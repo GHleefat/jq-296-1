@@ -1,0 +1,36 @@
+export const protoLexiconData: Array<{
+  wordId: string;
+  gloss: string;
+  form: string;
+}> = [
+  { wordId: "w1", gloss: "水", form: "woda" },
+  { wordId: "w2", gloss: "火", form: "pūr" },
+  { wordId: "w3", gloss: "土", form: "dʰeǵʰom" },
+  { wordId: "w4", gloss: "风", form: "h₂weh₁" },
+  { wordId: "w5", gloss: "太阳", form: "sāwel" },
+  { wordId: "w6", gloss: "月亮", form: "mḗh₁n̥s" },
+  { wordId: "w7", gloss: "星", form: "h₂stḗr" },
+  { wordId: "w8", gloss: "山", form: "mon" },
+  { wordId: "w9", gloss: "河", form: "dānū" },
+  { wordId: "w10", gloss: "树", form: "dóru" },
+  { wordId: "w11", gloss: "人", form: "moni" },
+  { wordId: "w12", gloss: "手", form: "ǵʰésr" },
+  { wordId: "w13", gloss: "足", form: "pod" },
+  { wordId: "w14", gloss: "眼", form: "h₃ekʷ" },
+  { wordId: "w15", gloss: "耳", form: "h₂ous" },
+  { wordId: "w16", gloss: "口", form: "mū" },
+  { wordId: "w17", gloss: "心", form: "ḱerd" },
+  { wordId: "w18", gloss: "头", form: "káput" },
+  { wordId: "w19", gloss: "一", form: "oi-no" },
+  { wordId: "w20", gloss: "二", form: "dwóh₁" },
+  { wordId: "w21", gloss: "三", form: "tréyes" },
+  { wordId: "w22", gloss: "四", form: "kʷetwóres" },
+  { wordId: "w23", gloss: "五", form: "pénkʷe" },
+  { wordId: "w24", gloss: "大", form: "meǵa" },
+  { wordId: "w25", gloss: "小", form: "smī" },
+  { wordId: "w26", gloss: "好", form: "h₁su" },
+  { wordId: "w27", gloss: "坏", form: "dʰus" },
+  { wordId: "w28", gloss: "吃", form: "h₁ed" },
+  { wordId: "w29", gloss: "喝", form: "peh₃" },
+  { wordId: "w30", gloss: "走", form: "gʷem-" },
+];

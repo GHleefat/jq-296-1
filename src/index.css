@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Lora", Georgia, serif;
+    background-color: #1a1410;
+    color: #f5ecd7;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(26, 20, 16, 0.6);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(201, 162, 74, 0.3);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(201, 162, 74, 0.5);
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-sepia-200/90 border border-bronze-500/30 rounded-lg
+           backdrop-blur-sm shadow-inner-parchment bg-noise bg-parchment-texture;
+  }
+
+  .panel-title {
+    @apply font-display text-bronze-400 text-lg tracking-wide
+           border-b border-bronze-500/20 pb-2 mb-3;
+  }
+
+  .btn {
+    @apply px-3 py-1.5 rounded-md font-serif text-sm
+           transition-all duration-200
+           border border-bronze-500/40
+           hover:border-bronze-400 hover:shadow-glow-bronze
+           active:scale-95;
+  }
+
+  .btn-primary {
+    @apply bg-forest-500 text-parchment-50 border-forest-400/50
+           hover:bg-forest-400 hover:border-forest-400;
+  }
+
+  .btn-secondary {
+    @apply bg-sepia-100 text-parchment-100 border-bronze-500/30
+           hover:bg-sepia-50;
+  }
+
+  .input-field {
+    @apply bg-sepia-300/80 border border-bronze-500/30 rounded-md
+           px-3 py-1.5 text-parchment-100 font-mono text-sm
+           focus:outline-none focus:border-bronze-400 focus:shadow-glow-bronze
+           placeholder:text-parchment-300/40;
+  }
+
+  .slider {
+    @apply w-full h-1.5 rounded-full bg-sepia-100 appearance-none cursor-pointer;
+  }
+
+  .slider::-webkit-slider-thumb {
+    @apply appearance-none w-4 h-4 rounded-full bg-bronze-500
+           shadow-node cursor-pointer transition-all
+           hover:bg-bronze-400 hover:scale-110;
+  }
+
+  .tag {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full
+           text-xs font-medium border;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 12px rgba(201, 162, 74, 0.4);
+  }
+
+  .content-auto {
+    content-visibility: auto;
+  }
+}
